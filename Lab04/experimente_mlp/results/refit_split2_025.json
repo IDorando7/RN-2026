@@ -1,0 +1,13 @@
+{
+  "noise": 0.25,
+  "split": 2,
+  "nested": false,
+  "epochs": 200,
+  "selection_accuracy": 0.9861666666666666,
+  "selection_loss": 0.04809335517883301,
+  "best_epoch": 185,
+  "best_source": "ema",
+  "train_accuracy": 0.9998333333333334,
+  "train_loss": 0.00462063226600488,
+  "seconds": 103.5243496410003
+}

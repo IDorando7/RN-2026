@@ -1,0 +1,25 @@
+{
+  "noise": 0.4,
+  "split": 2,
+  "nested": true,
+  "epochs": 200,
+  "selection_accuracy": 0.9823958333333334,
+  "selection_loss": 0.0552227724591891,
+  "best_epoch": 185,
+  "best_source": "raw",
+  "train_accuracy": 0.9985416666666667,
+  "train_loss": 0.0093612063365678,
+  "outer_before": {
+    "accuracy": 0.9859166666666667,
+    "loss": 0.04857979075113932
+  },
+  "outer_control": {
+    "accuracy": 0.98575,
+    "loss": 0.04855277093251546
+  },
+  "outer_refit": {
+    "accuracy": 0.986,
+    "loss": 0.046824854850769045
+  },
+  "seconds": 101.53319487599992
+}

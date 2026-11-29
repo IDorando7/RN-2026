@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.9898333333333333,
+  "loss": 0.03457237780094147,
+  "epoch": 169,
+  "seconds": 41.347079854000185,
+  "rows": 15000,
+  "configuration": "default_rng42 inverse + deskew + 3 affine views, SGD+L2, 784-100-10"
+}

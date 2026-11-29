@@ -1,0 +1,12 @@
+{
+  "best_epoch": 195,
+  "val_acc": 0.9856666666666667,
+  "val_loss": 0.0503624488512675,
+  "train_acc": 0.9998125,
+  "train_loss": 0.004711738422513008,
+  "epochs": 200,
+  "noise": 0.25,
+  "ema": false,
+  "source": "raw",
+  "seconds": 94.51153395099982
+}

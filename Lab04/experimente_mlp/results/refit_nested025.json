@@ -1,0 +1,25 @@
+{
+  "noise": 0.25,
+  "split": 2,
+  "nested": true,
+  "epochs": 200,
+  "selection_accuracy": 0.983125,
+  "selection_loss": 0.05819911946853002,
+  "best_epoch": 80,
+  "best_source": "ema",
+  "train_accuracy": 0.9997395833333333,
+  "train_loss": 0.004658873329559962,
+  "outer_before": {
+    "accuracy": 0.9838333333333333,
+    "loss": 0.05747994836171468
+  },
+  "outer_control": {
+    "accuracy": 0.9836666666666667,
+    "loss": 0.057089194297790524
+  },
+  "outer_refit": {
+    "accuracy": 0.98425,
+    "loss": 0.054474260012308755
+  },
+  "seconds": 102.30899201500006
+}

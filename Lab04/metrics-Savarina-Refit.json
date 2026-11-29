@@ -1,0 +1,16 @@
+{
+  "validation_before_refit": {
+    "loss": 0.04862496217091878,
+    "accuracy": 0.98625,
+    "epoch": 160,
+    "source": "EMA"
+  },
+  "refit_epochs_completed": 20,
+  "refit_updates": 9380,
+  "refit_initial_rate": 0.01,
+  "refit_seconds": 10.811119513999984,
+  "full_labeled_set_diagnostic": {
+    "loss": 0.016156102021535237,
+    "accuracy": 0.99585
+  }
+}
